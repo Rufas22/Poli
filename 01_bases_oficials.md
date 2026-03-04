@@ -1,0 +1,3 @@
+# Document 1 — Bases oficials (resum operatiu)
+- 3a prova: **Adequació psicoprofessional** (test de competències + entrevista personal), eliminatòria; s’aplica avaluació per competències amb llindars i resultat Apto/No apte. Font: Fitxa oficial **CIDO** de la convocatòria 46/25 (DOGC 9422, 28/05/2025). Enllaç: https://cido.diba.cat/oposicions/19526037/1587-places-de-cos-de-mossos-desquadra-mosso-de-lescala-basica-generalitat-de-catalunya-departament-dinterior-i-seguretat-publica
+- Anàlisi complementària de bases 46/25 amb desglossament de proves. Font: iOpos (anàlisi) https://www.iopos.es/blog/convocatoria-de-acceso-a-las-1-587-plazas-de-mosso-a-del-cuerpo-de-mossos-d-esquadra

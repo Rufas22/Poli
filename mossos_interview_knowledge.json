@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "title": "Mossos Interview Knowledge Pack",
+    "version": "2026-03-02"
+  },
+  "competencies": [
+    {
+      "id": "resp_qualitat",
+      "name": "Responsabilitat i orientació a la qualitat",
+      "key": true
+    },
+    {
+      "id": "treball_equip",
+      "name": "Cooperació i treball en equip"
+    },
+    {
+      "id": "autonomia",
+      "name": "Autonomia i iniciativa"
+    },
+    {
+      "id": "resolucio",
+      "name": "Resolució de problemes"
+    },
+    {
+      "id": "servei",
+      "name": "Orientació al servei a la ciutadania"
+    },
+    {
+      "id": "adaptabilitat",
+      "name": "Adaptabilitat i flexibilitat"
+    },
+    {
+      "id": "autocontrol",
+      "name": "Autocontrol i resistència a la pressió",
+      "key": true
+    },
+    {
+      "id": "autogestio",
+      "name": "Autogestió i desenvolupament personal",
+      "key": true
+    },
+    {
+      "id": "motivacio",
+      "name": "Motivació i identificació amb l’organització"
+    },
+    {
+      "id": "comunicacio",
+      "name": "Habilitats socials i comunicatives"
+    }
+  ],
+  "question_bank": {
+    "motivacio": [
+      "Per què vols ser Mosso d'Esquadra?",
+      "Què saps del cos i de les seves funcions?"
+    ],
+    "historial": [
+      "Explica un fracàs important i què vas aprendre.",
+      "Has rebut algun advertiment o acomiadament? Què va passar?"
+    ],
+    "estres_autocontrol": [
+      "Com gestiones la pressió? Dona un exemple concret.",
+      "Quan vas perdre els nervis? Què en vas aprendre?"
+    ],
+    "autoritat_conflictes": [
+      "Explica un conflicte amb un superior. Com el vas abordar?",
+      "Què fas si no estàs d’acord amb una ordre?"
+    ],
+    "suposits": [
+      "Veïns en discussió creixent; quina seqüència d’actuacions segueixes?",
+      "Control d’un conductor alterat i poc col·laborador; com actues?",
+      "Un company perd l’autocontrol en servei; com ho gestiones?"
+    ]
+  },
+  "scoring_rubric": {
+    "dimensions": [
+      {
+        "name": "coherencia",
+        "desc": "Consistència amb perfil i respostes prèvies"
+      },
+      {
+        "name": "claredat",
+        "desc": "Estructura, síntesi i concreció"
+      },
+      {
+        "name": "maduresa",
+        "desc": "Autocrítica i aprenentatges"
+      },
+      {
+        "name": "proporcionalitat",
+        "desc": "Ús prudent de la força; referència a protocols"
+      },
+      {
+        "name": "servei",
+        "desc": "Orientació a ciutadania i ètica pública"
+      }
+    ],
+    "scale": "1-10 per competència",
+    "min_pass_global": 50,
+    "key_competency_min": 4
+  },
+  "red_flags": [
+    "Contradiccions amb el biodata o entre respostes.",
+    "Negació de responsabilitat, actitud victimista.",
+    "Impulsivitat, agressivitat, desconeixement de protocols.",
+    "Motivació purament extrínseca (sou/estabilitat) sense vocació de servei."
+  ]
+}
